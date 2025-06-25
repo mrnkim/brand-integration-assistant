@@ -1,21 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { MetadataUpdateRequest } from '@/types';
 
 const API_KEY = process.env.TWELVELABS_API_KEY;
 const TWELVELABS_API_BASE_URL = process.env.TWELVELABS_API_BASE_URL;
 
-// Type definition for metadata request
-interface MetadataUpdateRequest {
-  videoId: string;
-  indexId: string;
-  metadata: {
-    source?: string;
-    sector?: string;
-    emotions?: string;
-    brands?: string;
-    locations?: string;
-    demographics?: string;
-  }
-}
 
 export async function PUT(request: NextRequest) {
   try {

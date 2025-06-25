@@ -587,3 +587,17 @@ export interface EmbeddingCheckResult {
   processedCount: number;
   totalCount: number;
 }
+
+// Type definition for metadata request
+export interface MetadataUpdateRequest {
+  videoId: string;
+  indexId: string;
+  metadata: {
+    source?: string;
+    sector?: string;
+    emotions?: string;
+    brands?: string;
+    locations?: string;
+    demographics?: string;
+  }
+}

@@ -245,7 +245,6 @@ export default function AdsLibrary() {
                 emotions: updatedVideo.user_metadata.emotions || '',
                 brands: updatedVideo.user_metadata.brands || '',
                 locations: updatedVideo.user_metadata.locations || '',
-                // 먼저 demographics_gender/age 필드 확인
                 demo_gender: updatedVideo.user_metadata.demographics_gender ||
                           (updatedVideo.user_metadata.demographics ?
                           extractDemographics(updatedVideo.user_metadata.demographics as string, 'gender') : ''),
