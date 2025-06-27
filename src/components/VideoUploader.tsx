@@ -431,7 +431,7 @@ const VideoUploader: React.FC<VideoUploaderProps> = ({ indexId, onUploadComplete
       // 1. Generate metadata
       let metadataResult;
       try {
-        const response = await fetch(`/api/generate?videoId=${videoId}`);
+        const response = await fetch(`/api/analyze?videoId=${videoId}`);
 
         if (!response.ok) {
           console.error(`Metadata generation failed with status ${response.status}`);
